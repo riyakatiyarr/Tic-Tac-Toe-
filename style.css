@@ -1,0 +1,88 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ffd2e3 0%, #fc9fc3 100%);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #ff61a0;
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+h2 {
+    margin: 10px 0 0;
+    font-weight: normal;
+}
+
+main {
+    padding: 30px;
+}
+
+.game-container {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-gap: 15px;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    background-color: #ffffff;
+    border: 3px solid #ff619b;
+    font-size: 48px;
+    font-weight: bold;
+    color: #f56a9f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.cell:hover {
+    transform: scale(1.1);
+}
+
+.cell.taken {
+    pointer-events: none;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 16px;
+    background-color: #ff619b;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #f56e94;
+}
+
+#status {
+    font-size: 1.2em;
+    margin-top: 20px;
+    color: #333;
+}
+
+footer {
+    margin-top: 40px;
+    background-color: #ff61a0;
+    color: white;
+    padding: 15px 0;
+}
